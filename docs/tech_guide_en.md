@@ -61,8 +61,12 @@ Since the cluster is private, it only accepts management traffic from the Bastio
 Deploy the Hello World application:
 
 ```Bash
-curl -L https://raw.githubusercontent.com/istio/istio/master/samples/helloworld/helloworld.yaml -o helloworld.yaml
+# 1) Download manifest
+curl -L https://raw.githubusercontent.com/mikerodionov/gcp-isolated-gke/main/k8s/helloworld.yaml -o helloworld.yaml
+# 2) Apply
 kubectl apply -f helloworld.yaml
+# 3) Watch external IP assignment
+kubectl get svc helloworld-service -w
 ```
 
 ## Verify Deployment

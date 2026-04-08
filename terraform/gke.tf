@@ -57,6 +57,9 @@ module "gke" {
     }
   ]
 
+  # Module default is true; disable so terraform destroy / replacement is allowed
+  deletion_protection = false
+
   # Ensure IAM roles are active before the cluster is created
   depends_on = [google_project_iam_member.gke_sa_roles]
 }
