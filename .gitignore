@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+
+# GCP Credentials
+*.json
+!k8s/*.yaml
+
+# Logs y SO
+*.log
+.DS_Store
